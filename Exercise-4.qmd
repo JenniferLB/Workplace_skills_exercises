@@ -118,7 +118,7 @@ Consider the results.
 
 ## Answers
 
-1.  Among men, there is significant association between being a part-time worker and self-rated health, which less good health indicated by men working part-time then full-time. There is not an association between part-time work and self-rated health among women.
+1.  Among men, there is significant association between being a part-time worker and self-rated health. Looking at the cross-tabulation, we see men working part-time indicate less good health then those working full-time. These results suggest there is not an association between part-time work and self-rated health among women.
 :::
 
 ## Part-time work and satisfaction with work-life balance
